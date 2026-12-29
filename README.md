@@ -2,3 +2,5 @@
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/vps.sh)
 ```
+## 修改html页面方法
+替换`/etc/haproxy/site.html`里面的内容即可
