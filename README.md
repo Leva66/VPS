@@ -1,5 +1,13 @@
 # 使用方法及注意事项
-### 先启用防火墙
+### 更新系统(ubuntu)
+```bash
+apt update && apt full-upgrade -y && apt autoremove -y
+```
+### 查看防火墙状态
+```bash
+ufw status
+```
+### 启用防火墙
 ```bash
 sudo ufw enable
 ```
