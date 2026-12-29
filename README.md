@@ -6,5 +6,9 @@ sudo ufw enable
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/vps.sh)
 ```
+检查一下是否开启了bbr：
+```bash
+sysctl net.ipv4.tcp_congestion_control
+```
 ## 修改html页面方法
 替换`/etc/haproxy/site.html`里面的内容即可
