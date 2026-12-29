@@ -1,2 +1,2 @@
 ## 安装命令
-`bash <(curl -fsSL https://github.com/Leva66/VPS/blob/main/vps.sh)`
+``bash <(curl -fsSL https://github.com/Leva66/VPS/blob/main/vps.sh)``
