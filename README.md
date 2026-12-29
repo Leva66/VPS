@@ -41,3 +41,11 @@ systemctl restart naiveproxy
 ### 另外两点
 - 客户端也要一起升级。 官方建议客户端保持最新版，这样流量特征才和当前的 Chrome 一致。
 - acme.sh 偶尔升级一下，执行 /root/.acme.sh/acme.sh --upgrade。证书续期是自动的，不用手动操作。
+### 生成新密码
+```bash
+NEW=$(openssl rand -hex 16)
+sed -i -E "s/^( *basic_auth +[^ ]+ +).*/\1$NEW/" /etc/naiveproxy/Caddyfile
+sed -i -E "s#(//[^:]+:)[^@]+@#\1$NEW@#" /root/naive-client.json
+systemctl restart naiveproxy && echo "新密码: $NEW"
+```
+然后在v2rayN里面把密码改成新密码即可！
