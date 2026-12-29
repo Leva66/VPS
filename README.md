@@ -1,4 +1,4 @@
-#使用方法及注意事项
+# 使用方法及注意事项
 ### 先启用防火墙
 ```bash
 sudo ufw enable
@@ -7,7 +7,7 @@ sudo ufw enable
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/vps.sh)
 ```
-###检查一下是否开启了bbr：
+### 检查一下是否开启了bbr：
 ```bash
 sysctl net.ipv4.tcp_congestion_control
 ```
