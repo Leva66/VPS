@@ -1,3 +1,7 @@
+## 先启用防火墙
+```bash
+sudo ufw enable
+```
 ## 安装命令
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/vps.sh)
