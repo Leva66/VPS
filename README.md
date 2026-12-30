@@ -15,7 +15,7 @@ sudo ufw enable
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/hy2.sh)
 ```
-### 检查一下是否开启了bbr：
+### 检查一下是否开启了BBR
 ```bash
 sysctl net.ipv4.tcp_congestion_control
 ```
