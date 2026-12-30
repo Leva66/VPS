@@ -31,4 +31,4 @@ systemctl restart sing-box
 systemctl status sing-box --no-pager                 # 应显示 active (running)
 ```
 ### 注意
-- acme.sh 偶尔升级一下，执行 /root/.acme.sh/acme.sh --upgrade。证书续期是自动的，不用手动操作。
+- acme.sh 偶尔升级一下，执行 `/root/.acme.sh/acme.sh --upgrade`。证书续期是自动的，不用手动操作。
