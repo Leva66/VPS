@@ -25,7 +25,7 @@ sysctl net.ipv4.tcp_congestion_control
 bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/up.sh)
 ```
 - 手动升级
-  - 如果升级时问是否替换 config.json，选 N（保留现有配置）
+> 如果升级时问是否替换 config.json，选 N（保留现有配置）
 ```bash
 cp /etc/sing-box/config.json /root/config.json.bak   # 先备份配置
 sing-box version                                     # 记下当前版本
