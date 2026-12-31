@@ -24,3 +24,5 @@ sysctl net.ipv4.tcp_congestion_control
 ```bash
 bash <(curl -fsSL https://get.hy2.sh/)
 ```
+### 更换html路径
+`/var/www/hysteria-masq/index.html`
