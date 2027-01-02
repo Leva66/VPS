@@ -24,5 +24,17 @@ sysctl net.ipv4.tcp_congestion_control
 ```bash
 bash <(curl -fsSL https://get.hy2.sh/)
 ```
+### 设置开机自启， 并立即启动服务
+```bash
+systemctl enable --now hysteria-server.service
+```
+### 重启服务， 通常在修改配置文件后执行
+```bash
+systemctl restart hysteria-server.service
+```
+### 查询服务状态
+```bash
+systemctl status hysteria-server.service
+```
 ### 更换html路径
 `/var/www/hysteria-masq/index.html`
