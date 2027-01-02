@@ -20,7 +20,11 @@ bash <(curl -fsSL https://raw.githubusercontent.com/Leva66/VPS/refs/heads/main/h
 sysctl net.ipv4.tcp_congestion_control
 ```
 ### 版本升级方法
-直接运行官方安装脚本即可
+- 查看版本
+```bash
+hysteria version
+```
+- 直接运行官方安装脚本即可
 ```bash
 bash <(curl -fsSL https://get.hy2.sh/)
 ```
